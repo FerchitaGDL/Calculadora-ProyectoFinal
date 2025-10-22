@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "nombre": "Ana Pérez",
+        "email": "ana.perez@udg.mx",
+        "carrera": "Ingeniería en Computación",
+        "semestre": 5
+    },
+    {
+        "id": 2,
+        "nombre": "Luis Pérez",
+        "email": "luis.perez@udg.mx",
+        "carrera": "Ingeniería en Inteligencia Artificial",
+        "semestre": 5
+    },
+    {
+        "id": 3,
+        "nombre": "Hanna Ramírez",
+        "email": "hannaramirez1824@gmail.com",
+        "carrera": "Inteligencia artificial",
+        "semestre": 3
+    },
+    {
+        "id": 4,
+        "nombre": "Montserrat",
+        "email": "montse123@gmail.com",
+        "carrera": "Inteligencia artificial",
+        "semestre": 3
+    }
+]
